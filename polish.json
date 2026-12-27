@@ -1,0 +1,47 @@
+{
+  "Kravexto-Black": [
+    "section"
+  ],
+  "Kravexto-Bold": [
+    "m",
+    "section",
+    "t",
+    "tcaron",
+    "uni0163",
+    "uni021B",
+    "x"
+  ],
+  "Kravexto-Light": [
+    "C",
+    "Cacute",
+    "Ccaron",
+    "Ccedilla",
+    "Ccircumflex",
+    "Cdotaccent",
+    "Euro",
+    "P",
+    "V_E",
+    "uni20B9"
+  ],
+  "Kravexto-Medium": [
+    "M",
+    "cent",
+    "uni00B2"
+  ],
+  "Kravexto-Regular": [
+    "Euro",
+    "ae",
+    "copyright",
+    "dollar",
+    "e",
+    "eacute",
+    "ebreve",
+    "ecircumflex",
+    "edieresis",
+    "egrave",
+    "emacron",
+    "oe",
+    "plus",
+    "plusminus"
+  ]
+}
