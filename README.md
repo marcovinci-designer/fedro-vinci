@@ -1,14 +1,14 @@
-# Kravexto
+# Fedro Vinci
 
-Kravexto is a typeface by Marco Vinci. A condensed display family for headlines and posters. Diagonal cuts interrupt its angular silhouettes. It supports the Google Fonts Latin Core character set, including combining accents and language-specific punctuation.
+Fedro Vinci is a typeface by Marco Vinci. A condensed display family for headlines and posters. Diagonal cuts interrupt its angular silhouettes. It supports the Google Fonts Latin Core character set, including combining accents and language-specific punctuation.
 
-[Marco Vinci](https://marcovinci.net) · Version 1.000 · SIL Open Font License 1.1
+[Marco Vinci](https://marcovinci.net) · Version 1.001 · SIL Open Font License 1.1
 
-![Kravexto specimen](fonts/kravexto/article/specimen.svg)
+![Fedro Vinci specimen](fonts/fedrovinci/article/specimen.svg)
 
 ## Using the family
 
-The [TrueType files](fonts/kravexto) install individually. Remove earlier development builds before installing an update. Open [the specimen](Specimen.pdf) for a complete Regular glyph chart and weight comparisons. Download this repository and open web/index.html locally to test the WOFF2 fonts.
+The [TrueType files](fonts/fedrovinci) install individually. Remove earlier development builds before installing an update. Open [the specimen](Specimen.pdf) for a complete Regular glyph chart and weight comparisons. Download this repository and open web/index.html locally to test the WOFF2 fonts.
 
 The 6 static styles are Black, Bold, Light, Medium, Regular, SemiBold.
 
@@ -38,14 +38,14 @@ The build uses fontmake and the pathops backend, adjusts outlines and metrics, a
 See [qa/REPORT.md](qa/REPORT.md). To repeat the full local profiles, use a separate environment with FontBakery 1.1.0 and the Fontspector 1.9.3 executable on PATH.
 
 ```sh
-fontbakery check-googlefonts --skip-network --json qa/fontbakery.json fonts/kravexto/*.ttf
-fontspector -p googlefonts --skip-network --json qa/fontspector.json fonts/kravexto/*.ttf
+fontbakery check-googlefonts --skip-network --json qa/fontbakery.json fonts/fedrovinci/*.ttf
+fontspector -p googlefonts --skip-network --json qa/fontspector.json fonts/fedrovinci/*.ttf
 ```
 
 Before submitting upstream, repeat both checks with network access. The descriptive text for the repository is kept at the root. The Google Fonts family folder contains the article and specimen. These files are a submission candidate. Google Fonts has not reviewed or accepted this release.
 
 ## License
 
-Copyright 2026 The Kravexto Project Authors (https://marcovinci.net)
+Copyright 2026 The Fedro Vinci Project Authors (https://marcovinci.net)
 
 The font software is distributed under the [SIL Open Font License 1.1](OFL.txt). Include the license when redistributing the font software.

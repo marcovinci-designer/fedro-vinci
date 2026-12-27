@@ -1,6 +1,6 @@
-# Kravexto quality review
+# Fedro Vinci quality review
 
-Static version 1.000 · 6 styles · 27 December 2026
+Static version 1.001 · 6 styles · 27 December 2026
 
 | Google Fonts profile | PASS | WARN | INFO | SKIP | FAIL | ERROR | FATAL |
 |---|---:|---:|---:|---:|---:|---:|---:|
